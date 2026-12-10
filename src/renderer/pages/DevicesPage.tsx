@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { Spinner } from '../components/common/Button';
 import { ConfigToolbar } from '../components/common/ConfigToolbar';
 import { RequireHub } from '../components/common/RequireHub';

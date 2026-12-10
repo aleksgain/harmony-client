@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { getDeviceType, type HarmonyDevice } from '../../types/harmony';
 import { Button } from '../common/Button';
 

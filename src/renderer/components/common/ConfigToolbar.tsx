@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect } from 'react';
 import { useHubCloud } from '../../hooks/useHubCloud';
 import { useConfigStore } from '../../store/configStore';

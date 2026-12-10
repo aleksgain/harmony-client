@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useState } from 'react';
 import { Button } from '../components/common/Button';
 import { HubList } from '../components/hubs/HubList';

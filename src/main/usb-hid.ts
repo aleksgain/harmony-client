@@ -69,7 +69,7 @@ async function loadHid(): Promise<NodeHid> {
     return hidModule;
   } catch (err) {
     hidLoadError = `USB support unavailable: node-hid failed to load (${(err as Error).message})`;
-    throw new Error(hidLoadError);
+    throw new Error(hidLoadError, { cause: err });
   }
 }
 

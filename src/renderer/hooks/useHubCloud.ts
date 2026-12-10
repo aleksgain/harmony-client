@@ -13,7 +13,7 @@ export function classifyDiscoveryServer(
   discoveryServer: string,
   serverUrl: string | null,
 ): HubCloud {
-  let host = '';
+  let host: string;
   try {
     host = new URL(discoveryServer).hostname.toLowerCase();
   } catch {

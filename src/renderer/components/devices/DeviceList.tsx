@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useState } from 'react';
 import { serverReady, useBackend } from '../../api/backends';
 import { useConfigStore } from '../../store/configStore';

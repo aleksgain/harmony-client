@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import type { ButtonHTMLAttributes } from 'react';
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger';

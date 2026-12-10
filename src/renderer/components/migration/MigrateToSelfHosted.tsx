@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { useState } from 'react';
 import { api } from '../../api/client';

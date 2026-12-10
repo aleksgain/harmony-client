@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect, type ReactNode } from 'react';
 
 export function Modal({

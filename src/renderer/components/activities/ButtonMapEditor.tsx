@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import type { ControlGroup, HarmonyAction, HarmonyDevice } from '../../types/harmony';
 
 /**

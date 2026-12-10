@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import type { HubConnectionState } from '../../types/harmony';
 
 const STYLES: Record<HubConnectionState | 'unknown', { dot: string; label: string }> = {

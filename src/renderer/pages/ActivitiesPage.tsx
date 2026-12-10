@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { ActivityList } from '../components/activities/ActivityList';
 import { Spinner } from '../components/common/Button';
 import { ConfigToolbar } from '../components/common/ConfigToolbar';

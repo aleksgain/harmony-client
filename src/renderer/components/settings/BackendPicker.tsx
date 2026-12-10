@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { BACKENDS } from '../../api/backends';
 import { useSettingsStore } from '../../store/settingsStore';
 import type { BackendKind } from '../../types/harmony';
