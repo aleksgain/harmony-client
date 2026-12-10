@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useState } from 'react';
 import { api } from '../../api/client';
 import { useSettingsStore } from '../../store/settingsStore';

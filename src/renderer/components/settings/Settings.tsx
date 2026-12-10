@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect, useState } from 'react';
 import { useSettingsStore } from '../../store/settingsStore';
 import type { Theme } from '../../types/harmony';

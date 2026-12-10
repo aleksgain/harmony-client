@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { DEVICE_TYPES, type DeviceTypeId } from '../../types/harmony';
 
 export function DeviceTypePicker({

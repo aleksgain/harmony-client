@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useMutation } from '@tanstack/react-query';
 import { useState, type FormEvent } from 'react';
 import { api } from '../../api/client';

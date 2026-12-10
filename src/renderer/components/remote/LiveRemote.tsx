@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useState } from 'react';
 import { hubWs } from '../../api/hub-ws';
 import { useHubConnection } from '../../hooks/useHubConnection';

@@ -18,7 +18,22 @@ updates:
       prefix: 'fix'
       prefix-development: 'chore'
       include: 'scope'
+    ignore:
+      # Held at v8 on purpose: v9+ is ESM-only and the main bundle is CommonJS
+      # (see src/main/store.ts).
+      - dependency-name: 'electron-store'
+        update-types: ['version-update:semver-major']
     groups:
+      # Packages whose majors must move together, or npm ci fails on peer deps.
+      react:
+        patterns: ['react', 'react-dom', '@types/react', '@types/react-dom']
+        update-types: ['major']
+      vite:
+        patterns: ['vite', 'vitest', '@vitest/*', '@vitejs/*', 'electron-vite']
+        update-types: ['major']
+      eslint:
+        patterns: ['eslint', '@eslint/*']
+        update-types: ['major']
       npm-dev-minor-and-patch:
         dependency-type: 'development'
         update-types: ['minor', 'patch']

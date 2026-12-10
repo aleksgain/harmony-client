@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { BACKENDS } from '../../api/backends';
 import { servicesByHost } from '../../types/harmony';

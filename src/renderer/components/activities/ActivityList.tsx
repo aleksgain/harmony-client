@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useState } from 'react';
 import { useLiveActivity } from '../../hooks/useLiveActivity';
 import type { Activity, HarmonyConfig } from '../../types/harmony';

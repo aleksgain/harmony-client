@@ -13,5 +13,6 @@
     },
     "outDir": "node_modules/.tsc/web"
   },
-  "include": ["src/renderer/**/*", "src/shared/**/*", "src/renderer/env.d.ts"]
+  "include": ["src/renderer/**/*", "src/shared/**/*", "src/renderer/env.d.ts"],
+  "exclude": ["src/**/__tests__/**", "src/**/*.test.ts"]
 }

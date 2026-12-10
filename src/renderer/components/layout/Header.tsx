@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useHubConnection } from '../../hooks/useHubConnection';
 import { useHubStore, useSelectedHub } from '../../store/hubStore';
 import { HubStatusBadge } from './HubStatusBadge';
