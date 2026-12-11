@@ -117,5 +117,9 @@
       "artifactName": "${name}-${version}-${arch}.${ext}",
       "maintainer": "Harmony Revival contributors <aleksgain@users.noreply.github.com>"
     }
+  },
+  "overrides": {
+    "tar": "^8.1.7",
+    "minimatch@>=7.0.0 <11.0.8": "^11.0.12"
   }
 }
