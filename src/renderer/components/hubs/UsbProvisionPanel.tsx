@@ -153,7 +153,7 @@ function IdentifiedDevice({ id }: { id: UsbIdentifyResult }): JSX.Element {
         {id.operations.map((op) => (
           <span
             key={op}
-            className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] dark:bg-navy-700"
+            className="rounded-sm bg-slate-100 px-1.5 py-0.5 text-[10px] dark:bg-navy-700"
           >
             {OP_LABELS[op] ?? op}
           </span>
@@ -187,12 +187,12 @@ function IdentifiedDevice({ id }: { id: UsbIdentifyResult }): JSX.Element {
         </Button>
       </div>
       {provInfo && (
-        <pre className="overflow-x-auto rounded bg-slate-100 p-2 text-xs dark:bg-navy-950">
+        <pre className="overflow-x-auto rounded-sm bg-slate-100 p-2 text-xs dark:bg-navy-950">
           {JSON.stringify(provInfo, null, 2)}
         </pre>
       )}
       {props && (
-        <pre className="overflow-x-auto rounded bg-slate-100 p-2 text-xs dark:bg-navy-950">
+        <pre className="overflow-x-auto rounded-sm bg-slate-100 p-2 text-xs dark:bg-navy-950">
           {JSON.stringify(props, null, 2)}
         </pre>
       )}

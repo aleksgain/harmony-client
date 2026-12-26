@@ -21,7 +21,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { error: E
     return (
       <div className="card space-y-3">
         <h2 className="font-semibold text-red-600 dark:text-red-400">This page crashed</h2>
-        <pre className="overflow-x-auto whitespace-pre-wrap rounded bg-slate-100 p-2 text-xs dark:bg-navy-950">
+        <pre className="overflow-x-auto whitespace-pre-wrap rounded-sm bg-slate-100 p-2 text-xs dark:bg-navy-950">
           {error.message}
         </pre>
         <p className="muted text-sm">
