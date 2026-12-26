@@ -56,7 +56,7 @@ export function DnsRewriteHelp(): JSX.Element {
       </div>
       <details>
         <summary className="cursor-pointer font-medium">Pi-hole / AdGuard Home</summary>
-        <pre className="mt-2 overflow-x-auto rounded bg-slate-100 p-2 text-xs dark:bg-navy-950">
+        <pre className="mt-2 overflow-x-auto rounded-sm bg-slate-100 p-2 text-xs dark:bg-navy-950">
           {HOSTS.map((h) => `${host} ${h}`).join('\n')}
         </pre>
         <p className="muted mt-1 text-xs">
@@ -65,7 +65,7 @@ export function DnsRewriteHelp(): JSX.Element {
       </details>
       <details>
         <summary className="cursor-pointer font-medium">dnsmasq / OpenWrt</summary>
-        <pre className="mt-2 overflow-x-auto rounded bg-slate-100 p-2 text-xs dark:bg-navy-950">
+        <pre className="mt-2 overflow-x-auto rounded-sm bg-slate-100 p-2 text-xs dark:bg-navy-950">
           {HOSTS.map((h) => `address=/${h}/${host}`).join('\n')}
         </pre>
       </details>

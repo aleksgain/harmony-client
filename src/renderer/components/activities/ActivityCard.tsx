@@ -35,7 +35,10 @@ export function ActivityCard({
       </div>
       <div className="flex flex-wrap gap-1">
         {members.map((d) => (
-          <span key={d.id} className="rounded bg-slate-100 px-1.5 py-0.5 text-xs dark:bg-navy-700">
+          <span
+            key={d.id}
+            className="rounded-sm bg-slate-100 px-1.5 py-0.5 text-xs dark:bg-navy-700"
+          >
             {getDeviceType(d.type).icon} {d.label}
           </span>
         ))}

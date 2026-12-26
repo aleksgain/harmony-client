@@ -6,10 +6,9 @@
     "moduleResolution": "Bundler",
     "jsx": "react-jsx",
     "types": [],
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["src/renderer/*"],
-      "@shared/*": ["src/shared/*"]
+      "@/*": ["./src/renderer/*"],
+      "@shared/*": ["./src/shared/*"]
     },
     "outDir": "node_modules/.tsc/web"
   },
